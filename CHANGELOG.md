@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/d0whc3r/spec-kit-axi/compare/v2.0.0...v2.0.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** consolidate dependency updates, CI zip build, and gitignore ([d633709](https://github.com/d0whc3r/spec-kit-axi/commit/d633709765a8b39bca80488455dad5cc93f1772a))
+
 # [2.0.0](https://github.com/d0whc3r/spec-kit-axi/compare/v1.1.4...v2.0.0) (2026-10-24)
 
 

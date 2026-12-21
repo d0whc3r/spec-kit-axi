@@ -12,7 +12,10 @@ import Button, { buttonVariants } from "@/components/ui/button.astro";
   aria-label="Artifacts"
 >
   <div class="flex items-center justify-between pb-2">
-    <p data-sidebar-title class="px-2 text-xs font-medium uppercase tracking-wide text-muted-foreground">
+    <p
+      data-sidebar-title
+      class="px-2 text-xs font-medium uppercase tracking-wide text-muted-foreground"
+    >
       Artifacts
     </p>
     <Button
@@ -24,29 +27,41 @@ import Button, { buttonVariants } from "@/components/ui/button.astro";
       aria-label="Collapse sidebar"
       aria-expanded="true"
     >
-      <svg data-chevron viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg
+        data-chevron
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
         <path d="m15 18-6-6 6-6"></path>
       </svg>
     </Button>
   </div>
-  <nav id="nav" class="flex gap-1 overflow-x-auto pb-1 lg:flex-col lg:overflow-x-visible lg:pb-0">
-  </nav>
+  <nav
+    id="nav"
+    class="flex gap-1 overflow-x-auto pb-1 lg:flex-col lg:overflow-x-visible lg:pb-0"
+  ></nav>
   <div
     id="sidebar-resize"
     class="absolute right-0 top-0 hidden h-full w-1.5 cursor-col-resize touch-none transition-colors hover:bg-border lg:block"
     role="separator"
     aria-orientation="vertical"
     aria-label="Resize sidebar"
-  >
-  </div>
+  ></div>
 </aside>
 
 <template id="tpl-nav-item">
   <button
     type="button"
     data-nav-item
-    class={buttonVariants({ variant: "ghost", size: "sm" }) +
-      " relative w-full shrink-0 justify-start font-normal text-muted-foreground aria-[current=page]:bg-primary/10 aria-[current=page]:font-semibold aria-[current=page]:text-primary max-lg:w-auto"}
+    class={
+      buttonVariants({ variant: "ghost", size: "sm" }) +
+      " relative w-full shrink-0 justify-start font-normal text-muted-foreground aria-[current=page]:bg-primary/10 aria-[current=page]:font-semibold aria-[current=page]:text-primary max-lg:w-auto"
+    }
   >
     <span data-label></span>
     <span data-abbr aria-hidden="true"></span>

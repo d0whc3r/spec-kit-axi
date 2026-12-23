@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.2](https://github.com/d0whc3r/spec-kit-axi/compare/v2.0.1...v2.0.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update astro to v7.5.2 and patch vulnerable dependencies ([f00a6a7](https://github.com/d0whc3r/spec-kit-axi/commit/f00a6a7e7f3909d10a5675d0d82ba4d2c1896140))
+
 ## [2.0.1](https://github.com/d0whc3r/spec-kit-axi/compare/v2.0.0...v2.0.1) (2026-12-21)
 
 

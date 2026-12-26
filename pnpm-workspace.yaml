@@ -11,4 +11,4 @@ packages:
 # Security fix: svgo and css-select pin css-what and domutils to vulnerable ranges.
 overrides:
   css-what: ^8.1.0
-  "domutils@<4.1.0": 4.1.0
+  "domutils@<4.1.0": 4.1.2
